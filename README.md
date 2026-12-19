@@ -1,8 +1,8 @@
 # `Hello, World!`
 
 Hello, my name is aria greene, I am a 16 year old Godot game developer.
-I primarily work on FPS games and VR projects.
-And also sometimes dabble in software development too :p 
+I primarily work on VR projects.
+And also sometimes dabble in normal software development too :p 
 
 * Age : `16`
 * Pronouns : `she/her`
